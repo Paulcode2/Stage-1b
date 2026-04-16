@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card - Frontend Wizards Stage 1B</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="card-wrapper">
+      <article data-testid="test-profile-card">
+        <!-- Header Section with Avatar -->
+        <header class="card-header">
+          <figure data-testid="test-avatar-figure">
+            <img
+              data-testid="test-user-avatar"
+              src="images/me.jpg"
+              alt="Profile avatar of a professional"
+              width="100"
+              height="100"
+            />
+            <figcaption>Professional Avatar</figcaption>
+          </figure>
+
+          <h2 data-testid="test-user-name">Paul Ifeoluwa-Levites</h2>
+
+          <div
+            class="time-display"
+            aria-live="polite"
+            aria-label="Current time in milliseconds"
+          >
+            Time: <span data-testid="test-user-time">0</span> ms
+          </div>
+        </header>
+
+        <!-- Body Section -->
+        <div class="card-body">
+          <!-- Biography -->
+          <p data-testid="test-user-bio">
+            Full-stack developer passionate about building accessible, scalable
+            web applications. Tennis Lover and open-source contributor. Always
+            learning new technologies and best practices.
+          </p>
+
+          <!-- Social Links -->
+          <nav
+            data-testid="test-user-social-links"
+            aria-label="Social media links"
+          >
+            <a
+              data-testid="test-user-social-twitter"
+              href="https://x.com/curlyhair_dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Twitter profile"
+              title="Twitter"
+            >
+              𝕏
+            </a>
+            <a
+              data-testid="test-user-social-github"
+              href="https://github.com/paulcode2"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit GitHub profile"
+              title="GitHub"
+            >
+              ⚙
+            </a>
+            <a
+              data-testid="test-user-social-linkedin"
+              href="https://linkedin.com/in/paul-ifeoluwa-levites"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit LinkedIn profile"
+              title="LinkedIn"
+            >
+              in
+            </a>
+          </nav>
+
+          <!-- Hobbies Section -->
+          <section data-testid="test-user-hobbies">
+            <h3>Hobbies</h3>
+            <ul data-testid="test-hobbies-list">
+              <li>Movies</li>
+              <li>Reading</li>
+              <li>Gaming</li>
+              <li>Photography</li>
+              <li>Tennis</li>
+            </ul>
+          </section>
+
+          <!-- Dislikes Section -->
+          <section data-testid="test-user-dislikes">
+            <h3>Dislikes</h3>
+            <ul data-testid="test-dislikes-list">
+              <li>Bugs</li>
+              <li>Poor Hygiene</li>
+              <li>Running</li>
+            </ul>
+          </section>
+        </div>
+      </article>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
